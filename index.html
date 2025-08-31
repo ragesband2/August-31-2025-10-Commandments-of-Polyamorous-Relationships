@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 Commandments of Polyamorous Relationships</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            margin: 20px;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        
+        table {
+            width: 80%;
+            margin: 0 auto;
+            border-collapse: collapse;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        th {
+            background-color: #4CAF50;
+            color: white;
+        }
+        
+        tr:hover {
+            background-color: #f5f5f5;
+            cursor: pointer;
+        }
+        
+        .commandment-content {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .commandment-text {
+            flex-grow: 1;
+        }
+        
+        .commandment-image {
+            max-width: 150px;
+            height: auto;
+            opacity: 0;
+            transform: scale(0.8);
+            transition: all 0.3s ease;
+        }
+        
+        /* Animation for color changes */
+        @keyframes colorShift {
+            0% { filter: hue-rotate(0deg) saturate(1); }
+            25% { filter: hue-rotate(90deg) saturate(1.5); }
+            50% { filter: hue-rotate(180deg) saturate(2); }
+            75% { filter: hue-rotate(270deg) saturate(1.5); }
+            100% { filter: hue-rotate(360deg) saturate(1); }
+        }
+        
+        @keyframes glowEffect {
+            0%, 100% { box-shadow: 0 0 5px rgba(255,255,255,0.5); }
+            50% { box-shadow: 0 0 20px rgba(255,255,255,0.8), 0 0 30px rgba(255,255,255,0.6); }
+        }
+        
+        .active-row {
+            animation: colorShift 2s ease-in-out infinite, glowEffect 2s ease-in-out infinite;
+        }
+        
+        .active-row .commandment-image {
+            opacity: 1;
+            transform: scale(1);
+        }
+    </style>
+</head>
+<body>
+    <h1>10 Commandments of Polyamorous Relationships</h1>
+    
+    <table id="commandmentsTable">
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Commandment</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr data-commandment="Wag Makipagkantutan kayna ex monogamy.">
+                <td>1</td>
+                <td class="commandment-text">Wag Makipagkantutan kayna ex monogamy.</td>
+            </tr>
+            <tr data-commandment="Wag Gawing tanga ang kantutan para kayna ex bigamy kapag ex na iwan na yan.">
+                <td>2</td>
+                <td class="commandment-text">Wag Gawing tanga ang kantutan para kayna ex bigamy kapag ex na iwan na yan.</td>
+            </tr>
+            <tr data-commandment="Ang gusto nina third party iwan si ex para walang selos kasi akin ay akin.">
+                <td>3</td>
+                <td class="commandment-text">Ang gusto nina third party iwan si ex para walang selos kasi akin ay akin.</td>
+            </tr>
+            <tr data-commandment="Walang selosa kapag naiwan may natitirang putahe.">
+                <td>4</td>
+                <td class="commandment-text">Walang selosa kapag naiwan may natitirang putahe.</td>
+            </tr>
+            <tr data-commandment="Ayoko sa babaeng taken na adultery iwan let go pass.">
+                <td>5</td>
+                <td class="commandment-text">Ayoko sa babaeng taken na adultery iwan let go pass.</td>
+            </tr>
+            <tr data-commandment="Hit natin age 30 para 100 karelasyon nayan.">
+                <td>6</td>
+                <td class="commandment-text">Hit natin age 30 para 100 karelasyon nayan.</td>
+            </tr>
+            <tr data-commandment="age 40 1000 na mga karelasyon.">
+                <td>7</td>
+                <td class="commandment-text">age 40 1000 na mga karelasyon.</td>
+            </tr>
+            <tr data-commandment="age 50 1 million jowa lahat imbitado sa concubinage party.">
+                <td>8</td>
+                <td class="commandment-text">age 50 1 million jowa lahat imbitado sa concubinage party.</td>
+            </tr>
+            <tr data-commandment="wag ka puro 1 is to 1 diretso impiyerno isang pag-ibig isang tanga">
+                <td>9</td>
+                <td class="commandment-text">wag ka puro 1 is to 1 diretso impiyerno isang pag-ibig isang tanga</td>
+            </tr>
+            <tr data-commandment="habambuhay mambabae ang goal ng move on is maraming isda lahat sila mahal ko sila sila din reciprocate ng love ang pagiging faithful ay lahat imbitado kung may maiwan sila tanga mahalaga ako nagstay sa party. kapag sila nangabit hanap ako trillion at libo libo para bagong taon bagong ex kalimot era kaya polygamy era na kami!!!.. para kapag nabisto hindi ka wasak utak purol 50/50 may mas better para kayna ex!!!!">
+                <td>10</td>
+                <td class="commandment-text">habambuhay mambabae ang goal ng move on is maraming isda lahat sila mahal ko sila sila din reciprocate ng love ang pagiging faithful ay lahat imbitado kung may maiwan sila tanga mahalaga ako nagstay sa party. kapag sila nangabit hanap ako trillion at libo libo para bagong taon bagong ex kalimot era kaya polygamy era na kami!!!.. para kapag nabisto hindi ka wasak utak purol 50/50 may mas better para kayna ex!!!!</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <script>
+        // Initialize speech synthesis
+        const synth = window.speechSynthesis;
+
+        // Function to speak text
+        function speakText(text) {
+            if (synth.speaking) {
+                synth.cancel();
+            }
+            
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.rate = 0.8; // Slower rate for better understanding
+            utterance.pitch = 1;
+            utterance.volume = 1;
+            
+            synth.speak(utterance);
+        }
+
+        // Add click event listeners to table rows
+        document.querySelectorAll('#commandmentsTable tbody tr').forEach(row => {
+            row.addEventListener('click', function() {
+                // Remove active state from other rows
+                document.querySelectorAll('.active-row').forEach(activeRow => {
+                    activeRow.classList.remove('active-row');
+                    activeRow.querySelector('.commandment-image')?.remove();
+                });
+                
+                // Add active state to current row
+                this.classList.add('active-row');
+                
+                // Get commandment text
+                const commandmentText = this.getAttribute('data-commandment');
+                
+                // Create and insert image
+                const img = document.createElement('img');
+                img.className = 'commandment-image';
+                img.src = `https://picsum.photos/seed/${Date.now()}/300/200.jpg`;
+                img.alt = 'Commandment Illustration';
+                this.appendChild(img);
+                
+                // Speak the commandment
+                speakText(commandmentText);
+            });
+        });
+
+        // Handle speech end
+        synth.onend = function(event) {
+            console.log('Speech finished');
+        };
+    </script>
+</body>
+</html>
